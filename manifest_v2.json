@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "979851862141",
+    "restype": "watchface",
+    "name": "TXCN FRAME",
+    "description": "FRAME 以工程化点线面结构构建界面秩序，强调清晰分区与信息效率，呈现理性、克制的工业风时间显示。",
+    "preview": [
+      "media/1000007661.png",
+      "media/1000007663.png",
+      "media/1000007664.png",
+      "media/1000007665.png",
+      "media/1000007666.png"
+    ],
+    "icon": "media/1000007662.png",
+    "cover": "media/1000007667.png",
+    "author": [
+      {
+        "name": "txcn",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/FRAME（9Prov1.1）.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
